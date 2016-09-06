@@ -1,4 +1,4 @@
-Quiz
+
 - The purpose of a database is to help people keep track of things. ( O, X )
 - Data is recorded facts and figures; information is knowledge derived from data. ( O, X )
 - A database management system (DBMS) creates, processes and administers databases. ( O, X )
