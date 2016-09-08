@@ -1,0 +1,5 @@
+- SQL stands for Standard Query Language. ( O, X )
+- SQL includes a data definition language, a data manipulation language, and SQL/Persistent stored modules. ( O, X )
+- The SQL keyword SELECT is used to specify the columns to be listed in the query results. ( O, X )
+- The SQL keyword FROM is used to specify the table to be used. ( O, X )
+- The SQL keyword WHERE is used to specify the table(s) that contain(s) the data to be retrieved. ( O, X )
