@@ -19,6 +19,13 @@ GROUP BY OrderNumber
 ## SQL-92 Standard
 > The SQL-92 Standard solved this non-determinism by requiring that all selected columns be part of the GROUP BY clause. So it would then reject the example query above.
 
+## MySQL Convention
+> Historically, MySQL took a different route: it allowed the query above, and picked one value of “SKU” among the group. So you may obtain
+(1000, 201000), (2000, 101100)
+or
+(1000, 202000), (2000, 101200)
+depending on MySQL’s implementation details, the access paths chosen to read the table, and subject to change in future versions; so in practice it was simply unpredictable.
+
 ## SQL-99 Standard
 > Starting from SQL-99, the concept of “functional dependency” was introduced; a column B is functionally dependent on columns {A1, A2} in a result set if all rows which share the same value of A1 and the same value of A2 necessarily share the same value of B. Then SQL-99 accordingly modifies the constraints on GROUP BY: by default it keeps the same rules as in SQL-92, but it allows a DBMS to optionally use a relaxed rule, specifically that all columns in the SELECT list merely need to be functionally dependent on the GROUP BY columns. That is known as “SQL optional feature T301” and it guarantees that inside a group of rows, all selected columns have identical values, thus making the query’s result deterministic.
 
