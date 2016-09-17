@@ -36,7 +36,7 @@ FROM SKU_DATA
 GROUP BY SKU;
 ```
 
-> SKU is a primary key of co, so all columns of co are functionally dependent on it, as expressed using this notation:
+> SKU is a primary key of SKU_DATA, so all columns of SKU_DATA are functionally dependent on it, as expressed using this notation:
 
 ```
 {SKU_DATA.SKU} -> {SKU_DATA.*}
