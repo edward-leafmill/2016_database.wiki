@@ -52,6 +52,12 @@ GROUP BY SKU;
 > Thus, SKU is functionally dependent on GROUP BY columns and the query is valid.
 > A UNIQUE index over a NOT NULL column could be used instead of a primary key and the same functional dependence would apply.
 
+# Related Commands
+```sql
+SHOW VARIABLES LIKE "%version%";
+
+SELECT @@sql_mode;
+```
 # Reference
 [[1] Server SQL Modes, MySQL 5.7 Reference Manual](http://dev.mysql.com/doc/refman/5.7/en/sql-mode.html)
 
