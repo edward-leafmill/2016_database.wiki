@@ -1,0 +1,5 @@
+All relations are tables, but not all tables are relations. ( O, X )
+A characteristic of a relation is that the rows of a relation may hold identical values. ( O, X )
+In relational terms as defined by E.F. Codd, a row is called a tuple. ( O, X )
+In functional dependencies, the attribute whose value is known or given is referred to as the determinant. ( O, X )
+A row can be uniquely identified by a key. ( O, X )
