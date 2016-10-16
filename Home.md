@@ -17,7 +17,7 @@
 [Team Assignment #1](https://github.com/edward-leafmill/2016_database/wiki/%ED%8C%80%EB%B3%84-%EA%B3%BC%EC%A0%9C-%231)
 
 ## Supplement
-[TEAM](https://github.com/edward-leafmill/2016_database/wiki/TEAM)
+[TEAM Members](https://github.com/edward-leafmill/2016_database/wiki/TEAM)
 
 [Functional Dependency - ONLY_FULL_GROUP_BY mode](https://github.com/edward-leafmill/2016_database/wiki/ONLY_FULL_GROUP_BY-mode-in-MySQL)
 
