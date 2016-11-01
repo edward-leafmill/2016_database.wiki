@@ -18,6 +18,8 @@
 
 [Team Assignment #1](https://github.com/edward-leafmill/2016_database/wiki/%ED%8C%80%EB%B3%84-%EA%B3%BC%EC%A0%9C-%231)
 
+[Team Assignment #2](https://github.com/edward-leafmill/2016_database/wiki/%ED%8C%80%EB%B3%84-%EA%B3%BC%EC%A0%9C%232)
+
 ## Supplement
 [TEAM Members](https://github.com/edward-leafmill/2016_database/wiki/TEAM)
 
