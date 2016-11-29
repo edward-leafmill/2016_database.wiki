@@ -33,4 +33,5 @@ AND C.교과목코드 = A.교과목코드;
 
 ## Reference
 [1] Baron Schwartz et. al., High Performance MySQL, 3rd Edition, 2012
+
 [2] Rick Palkovic, Sun and MySQL: How It Stacks Up for Developers, 2008
