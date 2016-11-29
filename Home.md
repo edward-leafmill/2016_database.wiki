@@ -26,3 +26,5 @@
 [Functional Dependency - ONLY_FULL_GROUP_BY mode](https://github.com/edward-leafmill/2016_database/wiki/ONLY_FULL_GROUP_BY-mode-in-MySQL)
 
 [Database System Development Lifecycle](https://github.com/edward-leafmill/2016_database/wiki/Database-System-Development-Lifecycle-(DSDLC))
+
+[MySQL Server Architecture] (https://github.com/edward-leafmill/2016_database/wiki/MySQL-Server-Architecture)
