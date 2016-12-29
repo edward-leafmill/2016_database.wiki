@@ -1,5 +1,7 @@
 # Welcome to the 2016_database wiki!
 
+[성적 이의신청 하기](https://github.com/edward-leafmill/2016_database/wiki/%EC%84%B1%EC%A0%81-%EC%9D%B4%EC%9D%98%EC%8B%A0%EC%B2%AD)
+
 ## Warm down
 [CH.01 Warm down](https://github.com/edward-leafmill/2016_database/wiki/CH.01-Warm-Down)
 
